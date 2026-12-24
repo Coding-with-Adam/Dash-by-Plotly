@@ -6,6 +6,7 @@ My goal is to make this a sustainable project for myself and my viewers. This re
  - [Patreon support](https://www.patreon.com/charmingdata)
 
 ## Dash-by-Plotly
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/Coding-with-Adam/Dash-by-Plotly?path=Analytic_Web_Apps/Excel_to_Dash_Animal_Shelter)
 This Repository is dedicated to teaching Dash and Plotly to anyone that is interested. 
 Dash is a powerful platform that can benefit anyone that works with data: analytical consultants, data analysts, professors, 
 business owners, financial analysts, or those that work in marketing, social media, the medical field... If you work with data, Dash Plotly is a great tool to have.
